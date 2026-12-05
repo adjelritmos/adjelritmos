@@ -121,15 +121,15 @@
 
 <!-- Painel e snake gerados a cada 12 h pelo workflow .github/workflows/profile.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-light.svg"/>
-  <img src="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-dark.svg" alt="Atividade no GitHub" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-dark.svg?v=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-light.svg?v=2"/>
+  <img src="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/activity-dark.svg?v=2" alt="Atividade no GitHub" width="100%"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake.svg"/>
-  <img src="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake-dark.svg" alt="Snake das contribuições" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake-dark.svg?v=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake.svg?v=2"/>
+  <img src="https://raw.githubusercontent.com/adjelritmos/adjelritmos/output/snake-dark.svg?v=2" alt="Snake das contribuições" width="100%"/>
 </picture>
 
 <br/><br/>
