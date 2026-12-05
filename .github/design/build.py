@@ -13,6 +13,9 @@ ICONS = json.load(open(os.path.join(HERE, "icons.json")))
 
 # ─────────────────────────────── dados ───────────────────────────────
 PROJECTS = [
+    dict(id="adjeltron", name="adjeltron", tag="Web + Desktop · 2026", url="adjeltron.vercel.app",
+         desc="Simulador de eletrónica e robótica no navegador: liga o circuito em 2D, monta peças à escala em 3D e programa em C/C++ como num Arduino — com eletrónica, física e rede reais. 384 componentes e 18 placas programáveis.",
+         stack=["3D", "C/C++", "Simulação"]),
     dict(id="edi", name="EDI⁺ Tools", tag="CeDRI · IPB · 2026", url="edi.ipb.pt/edi",
          desc="Ferramentas de avaliação de Equidade, Diversidade e Inclusão para instituições de investigação, com insights orientados a dados. Desenvolvida de ponta a ponta, do frontend às APIs.",
          stack=["React", "Node.js", "Full Stack"]),
@@ -391,8 +394,9 @@ def section(num, ic, title, t, th):
 for th, t in THEMES.items():
     save("hero", th, hero(t, th))
     save("about", th, about(t, th))
-    save("project-" + PROJECTS[0]["id"], th, project_card(PROJECTS[0], t, th, wide=True))
-    for p in PROJECTS[1:]:
+    for p in PROJECTS[:2]:
+        save("project-" + p["id"], th, project_card(p, t, th, wide=True))
+    for p in PROJECTS[2:]:
         save("project-" + p["id"], th, project_card(p, t, th))
     save("others", th, others(t, th))
     save("stack", th, stack(t, th))

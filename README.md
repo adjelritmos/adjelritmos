@@ -36,6 +36,12 @@
   <img src="./assets/ui/section-producao-dark.svg" alt="Em produção" width="100%"/>
 </picture>
 
+<a href="https://adjeltron.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/project-adjeltron-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ui/project-adjeltron-light.svg"/>
+  <img src="./assets/ui/project-adjeltron-dark.svg" alt="adjeltron — simulador de eletrónica e robótica" width="100%"/>
+</picture></a>
+
 <a href="https://edi.ipb.pt/edi/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ui/project-edi-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="./assets/ui/project-edi-light.svg"/>
