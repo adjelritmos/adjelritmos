@@ -3,7 +3,7 @@
 Todos os componentes visuais do README (hero, cartões, stack, percurso…) são SVG gerados por `build.py`, com versões clara e escura.
 
 ```bash
-python3 .github/design/build.py   # regenera assets/ui/
+python3 .github/design/build.py   # regenera .github/assets/ui/
 ```
 
 - Dados (projetos, percurso, stack): no topo de `build.py`

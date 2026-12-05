@@ -7,7 +7,7 @@ Edita os dados em baixo (PROJECTS, OTHERS, TIMELINE, STACK) e volta a correr.
 import base64, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "..", "assets", "ui")
+OUT = os.path.join(HERE, "..", "assets", "ui")
 os.makedirs(OUT, exist_ok=True)
 ICONS = json.load(open(os.path.join(HERE, "icons.json")))
 
