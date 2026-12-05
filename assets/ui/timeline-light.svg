@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="620" viewBox="0 0 880 620" role="img" aria-label="Percurso">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="ig" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity=".85"/><stop offset=".3" stop-color="#d0d7de"/><stop offset=".75" stop-color="#d0d7de"/><stop offset="1" stop-color="#7c3aed" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <radialGradient id="ga"><stop offset="0" stop-color="#06b6d4" stop-opacity=".25"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gb"><stop offset="0" stop-color="#7c3aed" stop-opacity=".25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <linearGradient id="vl" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="0" y2="620"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace; }
+  .fade { }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-out infinite; }
+  .drift1 { animation: d1 12s ease-in-out infinite alternate; }
+  .drift2 { animation: d2 14s ease-in-out infinite alternate; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.8); opacity: 0; } }
+  @keyframes d1 { to { transform: translate(80px, 26px); } }
+  @keyframes d2 { to { transform: translate(-90px, -20px); } }
+  .draw { }
+</style>
+<line class="draw" x1="30" y1="56" x2="30" y2="580" stroke="url(#vl)" stroke-width="3" stroke-linecap="round"/>
+<g class="fade" style="animation-delay:0.15s">
+<circle class="pulse" cx="30" cy="56" r="8" fill="#06b6d4"/>
+<circle cx="30" cy="56" r="10" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><circle cx="30" cy="56" r="4" fill="#06b6d4" filter="url(#glow)"/>
+<rect x="66.75" y="20.75" width="810.5" height="102.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="86" y="44" width="48" height="48" rx="13" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(98.0,56.0) scale(1.000)" fill="none" stroke="url(#ig)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></g>
+<text x="154" y="56" font-size="17" font-weight="700" fill="#1f2328">Mestrado em Electrotecnia e Computação</text>
+<text x="154" y="78" font-size="13" font-weight="600" fill="#0e7490">Instituto Politécnico de Bragança</text>
+<text x="154" y="102" font-size="13" fill="#59636e">Aprofundamento em engenharia de software e sistemas.</text>
+<rect x="803.0" y="40" width="55.0" height="24" rx="12" fill="url(#g)"/><text x="830.5" y="56" text-anchor="middle" font-size="11" font-weight="800" letter-spacing=".8" fill="#ffffff">ATUAL</text>
+</g>
+<g class="fade" style="animation-delay:0.31s">
+<circle cx="30" cy="176" r="10" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><circle cx="30" cy="176" r="4" fill="#7c3aed" filter="url(#glow)"/>
+<rect x="66.75" y="140.75" width="810.5" height="102.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="86" y="164" width="48" height="48" rx="13" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(98.0,176.0) scale(1.000)" fill="none" stroke="url(#ig)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8" /><path d="M3 22h18" /><path d="M14 22a7 7 0 1 0 0-14h-1" /><path d="M9 14h2" /><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></g>
+<text x="154" y="176" font-size="17" font-weight="700" fill="#1f2328">Bolsa de Iniciação à Investigação</text>
+<text x="154" y="198" font-size="13" font-weight="600" fill="#0e7490">CeDRI · IPB</text>
+<text x="154" y="222" font-size="13" fill="#59636e">Desenvolvimento full stack da plataforma EDI⁺ Tools, hoje em produção.</text>
+<rect x="743.6" y="160" width="114.4" height="24" rx="12" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="800.8" y="176" text-anchor="middle" font-size="11" font-weight="800" letter-spacing=".8" fill="#0e7490">MAR – AGO 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.47s">
+<circle cx="30" cy="296" r="10" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><circle cx="30" cy="296" r="4" fill="#7c3aed" filter="url(#glow)"/>
+<rect x="66.75" y="260.75" width="810.5" height="102.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="86" y="284" width="48" height="48" rx="13" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(98.0,296.0) scale(1.000)" fill="none" stroke="url(#ig)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" /><path d="M8.5 2h7" /><path d="M7 16h10" /></g>
+<text x="154" y="296" font-size="17" font-weight="700" fill="#1f2328">Estágio · Frontend</text>
+<text x="154" y="318" font-size="13" font-weight="600" fill="#0e7490">CeDRI · IPB</text>
+<text x="154" y="342" font-size="13" fill="#59636e">Frontend do portal científico ChemPixel (análise de imagens).</text>
+<rect x="783.2" y="280" width="74.8" height="24" rx="12" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="820.6" y="296" text-anchor="middle" font-size="11" font-weight="800" letter-spacing=".8" fill="#0e7490">JAN 2026</text>
+</g>
+<g class="fade" style="animation-delay:0.63s">
+<circle cx="30" cy="416" r="10" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><circle cx="30" cy="416" r="4" fill="#7c3aed" filter="url(#glow)"/>
+<rect x="66.75" y="380.75" width="810.5" height="102.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="86" y="404" width="48" height="48" rx="13" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(98.0,416.0) scale(1.000)" fill="none" stroke="url(#ig)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></g>
+<text x="154" y="416" font-size="17" font-weight="700" fill="#1f2328">Licenciatura em Informática de Gestão</text>
+<text x="154" y="438" font-size="13" font-weight="600" fill="#0e7490">Instituto Politécnico de Bragança</text>
+<text x="154" y="462" font-size="13" fill="#59636e">Certificado de Mérito — melhor aluno do curso, média 15 valores.</text>
+<rect x="763.4" y="400" width="94.6" height="24" rx="12" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="810.7" y="416" text-anchor="middle" font-size="11" font-weight="800" letter-spacing=".8" fill="#0e7490">2022 – 2025</text>
+</g>
+<g class="fade" style="animation-delay:0.79s">
+<circle cx="30" cy="536" r="10" fill="#ffffff" stroke="url(#g)" stroke-width="3"/><circle cx="30" cy="536" r="4" fill="#7c3aed" filter="url(#glow)"/>
+<rect x="66.75" y="500.75" width="810.5" height="102.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="86" y="524" width="48" height="48" rx="13" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(98.0,536.0) scale(1.000)" fill="none" stroke="url(#ig)" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></g>
+<text x="154" y="536" font-size="17" font-weight="700" fill="#1f2328">Estágio curricular · Mobile</text>
+<text x="154" y="558" font-size="13" font-weight="600" fill="#0e7490">Megatic</text>
+<text x="154" y="582" font-size="13" fill="#59636e">Desenvolvimento de aplicação mobile com FlutterFlow.</text>
+<rect x="743.6" y="520" width="114.4" height="24" rx="12" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="800.8" y="536" text-anchor="middle" font-size="11" font-weight="800" letter-spacing=".8" fill="#0e7490">JUL – AGO 2023</text>
+</g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" role="img" aria-label="Outros projetos">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="ig" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity=".85"/><stop offset=".3" stop-color="#d0d7de"/><stop offset=".75" stop-color="#d0d7de"/><stop offset="1" stop-color="#7c3aed" stop-opacity=".7"/></linearGradient>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <radialGradient id="ga"><stop offset="0" stop-color="#06b6d4" stop-opacity=".25"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gb"><stop offset="0" stop-color="#7c3aed" stop-opacity=".25"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace; }
+  .fade { }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-out infinite; }
+  .drift1 { animation: d1 12s ease-in-out infinite alternate; }
+  .drift2 { animation: d2 14s ease-in-out infinite alternate; }
+  @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(2.8); opacity: 0; } }
+  @keyframes d1 { to { transform: translate(80px, 26px); } }
+  @keyframes d2 { to { transform: translate(-90px, -20px); } }
+  
+</style>
+<g class="fade" style="animation-delay:0.00s">
+<rect x="0.8" y="0.75" width="208.0" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="18.0" y="18" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(28.0,28.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></g>
+<rect x="133.9" y="26" width="57.6" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="162.7" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Mobile</text>
+<text x="18.0" y="88" font-size="15.5" font-weight="700" fill="#1f2328">Bíblia LMCruz</text>
+<text x="18.0" y="112" font-size="12.5" fill="#59636e">Ouvir e partilhar</text>
+<text x="18.0" y="131" font-size="12.5" fill="#59636e">versículos, planos de</text>
+<text x="18.0" y="150" font-size="12.5" fill="#59636e">leitura e devocionais.</text>
+</g>
+<g class="fade" style="animation-delay:0.08s">
+<rect x="224.2" y="0.75" width="208.0" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="241.5" y="18" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(251.5,28.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></g>
+<rect x="357.4" y="26" width="57.6" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="386.2" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Mobile</text>
+<text x="241.5" y="88" font-size="15.5" font-weight="700" fill="#1f2328">Louvores Evangélicos</text>
+<text x="241.5" y="112" font-size="12.5" fill="#59636e">Hinário com reprodução</text>
+<text x="241.5" y="131" font-size="12.5" fill="#59636e">offline.</text>
+</g>
+<g class="fade" style="animation-delay:0.16s">
+<rect x="447.8" y="0.75" width="208.0" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="465.0" y="18" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(475.0,28.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="M8 14h.01" /><path d="M12 14h.01" /><path d="M16 14h.01" /><path d="M8 18h.01" /><path d="M12 18h.01" /><path d="M16 18h.01" /></g>
+<rect x="574.3" y="26" width="64.2" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="606.4" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Desktop</text>
+<text x="465.0" y="88" font-size="15.5" font-weight="700" fill="#1f2328">Escala dos Irmãos</text>
+<text x="465.0" y="112" font-size="12.5" fill="#59636e">Gestão de membros e</text>
+<text x="465.0" y="131" font-size="12.5" fill="#59636e">exportação de escalas.</text>
+</g>
+<g class="fade" style="animation-delay:0.24s">
+<rect x="671.2" y="0.75" width="208.0" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="688.5" y="18" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(698.5,28.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></g>
+<rect x="797.8" y="26" width="64.2" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="829.9" y="41" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Desktop</text>
+<text x="688.5" y="88" font-size="15.5" font-weight="700" fill="#1f2328">CasaFlow</text>
+<text x="688.5" y="112" font-size="12.5" fill="#59636e">Divisão justa de despesas</text>
+<text x="688.5" y="131" font-size="12.5" fill="#59636e">em casas partilhadas.</text>
+</g>
+<g class="fade" style="animation-delay:0.32s">
+<rect x="0.8" y="182.75" width="282.5" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="18.0" y="200" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(28.0,210.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></g>
+<rect x="142.4" y="208" width="123.6" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="204.2" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Mobile · Desktop</text>
+<text x="18.0" y="270" font-size="15.5" font-weight="700" fill="#1f2328">Academia de Treinamento</text>
+<text x="18.0" y="294" font-size="12.5" fill="#59636e">Projeto final de licenciatura —</text>
+<text x="18.0" y="313" font-size="12.5" fill="#59636e">módulos progressivos e comandos de</text>
+<text x="18.0" y="332" font-size="12.5" fill="#59636e">voz.</text>
+</g>
+<g class="fade" style="animation-delay:0.40s">
+<rect x="298.8" y="182.75" width="282.5" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="316.0" y="200" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(326.0,210.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v3" /><path d="M6 6v11" /><path d="M10 3v18" /><path d="M14 8v7" /><path d="M18 5v13" /><path d="M22 10v3" /></g>
+<rect x="493.2" y="208" width="70.8" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="528.6" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Web · IA</text>
+<text x="316.0" y="270" font-size="15.5" font-weight="700" fill="#1f2328">AssemblyGram</text>
+<text x="316.0" y="294" font-size="12.5" fill="#59636e">Conversação natural com</text>
+<text x="316.0" y="313" font-size="12.5" fill="#59636e">speech-to-text e text-to-speech.</text>
+</g>
+<g class="fade" style="animation-delay:0.48s">
+<rect x="596.8" y="182.75" width="282.5" height="166.5" rx="16" fill="url(#cardbg)" stroke="#d0d7de"/>
+<rect x="614.0" y="200" width="40" height="40" rx="11" fill="#ffffff" stroke="#d0d7de"/><g transform="translate(624.0,210.0) scale(0.833)" fill="none" stroke="url(#ig)" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></g>
+<rect x="824.2" y="208" width="37.8" height="22" rx="11" fill="none" stroke="url(#g)" stroke-width="1.2"/><text x="843.1" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0e7490">Web</text>
+<text x="614.0" y="270" font-size="15.5" font-weight="700" fill="#1f2328">Quiz Bíblico Online</text>
+<text x="614.0" y="294" font-size="12.5" fill="#59636e">Quiz interativo com ranking e modos</text>
+<text x="614.0" y="313" font-size="12.5" fill="#59636e">de jogo.</text>
+</g>
+</svg>
