@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:3b82f6,100:7c3aed&height=220&section=header&text=Adjel%20Soares&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Desktop&descSize=18&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/adjelritmos">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=640&height=45&lines=Construo+produtos+do+zero+ao+deploy+%F0%9F%9A%80;Investigador+full+stack+no+CeDRI+%C2%B7+IPB;4+projetos+em+produ%C3%A7%C3%A3o;React+%C2%B7+React+Native+%C2%B7+Node+%C2%B7+Python" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=640&height=45&lines=Construo+produtos+do+zero+ao+deploy+%F0%9F%9A%80;Investigador+full+stack+no+CeDRI+%C2%B7+IPB;5+projetos+em+produ%C3%A7%C3%A3o;React+%C2%B7+React+Native+%C2%B7+Node+%C2%B7+Python" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
@@ -74,6 +74,15 @@ const adjel = {
       &nbsp;&nbsp;<a href="https://lungwa-non.onrender.com"><img src="https://img.shields.io/badge/●_Live-00f0ff?style=flat-square&labelColor=0d1117" valign="middle"/></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://lmcruz.onrender.com"><img src="./assets/lmcruz.jpg" alt="Levando a Mensagem da Cruz"/></a>
+      <h3>Levando a Mensagem da Cruz</h3>
+      <p>Site do ministério <b>LMCruz</b>: atividades, devocionais e formas de participar — levando amor, esperança e ação prática às comunidades através do Evangelho.</p>
+      <img src="https://skillicons.dev/icons?i=react,vite&theme=dark" height="28"/>
+      &nbsp;&nbsp;<a href="https://lmcruz.onrender.com"><img src="https://img.shields.io/badge/●_Live-00f0ff?style=flat-square&labelColor=0d1117" valign="middle"/></a>
+    </td>
+  </tr>
 </table>
 
 <sub>⏳ Os projetos no Render podem demorar alguns segundos a acordar no primeiro acesso.</sub>
@@ -84,7 +93,6 @@ const adjel = {
 
 | | Projeto | O que faz | Plataforma |
 |:-:|:--|:--|:-:|
-| ✝️ | **Levando a Mensagem da Cruz** · [site](https://lmcruz.onrender.com) | Devocionais, estudos bíblicos e atividades | Web |
 | 📖 | **Bíblia LMCruz** | Ouvir e partilhar versículos, planos de leitura | Mobile |
 | 🎵 | **Louvores Evangélicos** | Hinário com reprodução offline | Mobile |
 | 🎓 | **Academia de Treinamento Evangelístico** | Projeto final de licenciatura — módulos progressivos e comandos de voz | Mobile + Desktop |
